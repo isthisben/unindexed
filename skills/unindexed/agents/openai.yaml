@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unindexed"
+  short_description: "Investigate public archives with replayable evidence"
+  default_prompt: "Use $unindexed to investigate this public archive, test for prior work, and return primary-source evidence I can replay."

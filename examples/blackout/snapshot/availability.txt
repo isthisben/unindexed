@@ -1,0 +1,2 @@
+#Network Station Location Channel Quality SampleRate Earliest                    Latest                     
+CA       CESP    --       HNZ     D       200.0      2025-04-28T10:33:30.000000Z 2025-04-28T10:34:30.000000Z

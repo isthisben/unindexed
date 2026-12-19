@@ -1,0 +1,108 @@
+[
+  {
+    "station": "ARES",
+    "stream": "CA.ARES..HNZ",
+    "source_id": "tail-CA-ARES.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=ARES&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        112640,
+        113152
+      ],
+      [
+        113664,
+        123904
+      ]
+    ],
+    "sample_sha256_i32le": "5e615beba6a21864e359bdbdaad0080978781ae85449fac5021b8b30e1455375",
+    "excerpt_sha256": "e6cef838796ab00195c309ed600424af144286fc998ee2fc1ea96cd4773435ea"
+  },
+  {
+    "station": "CELO",
+    "stream": "CA.CELO..HNZ",
+    "source_id": "tail-CA-CELO.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CELO&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        126464,
+        141312
+      ],
+      [
+        141824,
+        142336
+      ]
+    ],
+    "sample_sha256_i32le": "51891bc3021c4b7c13c7a587f3382e9bb4fc061c0f60835efe9c3fb011327ff2",
+    "excerpt_sha256": "3589aa7eba06073e8d59856fed29dea529ffa1d4eb5ca573a49c3f63c31c5dfd"
+  },
+  {
+    "station": "CESP",
+    "stream": "CA.CESP..HNZ",
+    "source_id": "day-CESP.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T00:00:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        8640000,
+        8654336
+      ]
+    ],
+    "sample_sha256_i32le": "5b3c775856e05acb15d9071f25f8a1b3ac510710972cfce39e39cdf8a006e104",
+    "excerpt_sha256": "9713a228b4411e88ff637e927685a398daed829d6c866ed7c301857a48991ced"
+  },
+  {
+    "station": "CFLI",
+    "stream": "CA.CFLI..HNZ",
+    "source_id": "tail-CA-CFLI.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CFLI&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        1028096,
+        1028608
+      ]
+    ],
+    "sample_sha256_i32le": "fc72f2ae28580f9f585b96aff386b82a3799ba810cc5b16381e2a1910ed8588d",
+    "excerpt_sha256": "214f1450639a0b1862ebfad954c908a68f8d2389cf23cd7298b1c703c7fd5f0c"
+  },
+  {
+    "station": "CGRY",
+    "stream": "CA.CGRY..HNZ",
+    "source_id": "tail-CA-CGRY.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CGRY&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        259584,
+        274944
+      ]
+    ],
+    "sample_sha256_i32le": "5a2b7550c359c597d4af7bf73b10e39e796451ac128975fe2344f1e5ab64b79e",
+    "excerpt_sha256": "45fb9a242eebc01d79fee514c5bd64dd61b79a7b68ade7bfc0e68f195527e4b0"
+  },
+  {
+    "station": "CLLI",
+    "stream": "CA.CLLI..HNZ",
+    "source_id": "tail-CA-CLLI.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CLLI&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        184320,
+        196608
+      ]
+    ],
+    "sample_sha256_i32le": "0a68292fd8b38604c685c4003c081eba8ff4859de4f2dad9b5c4726d4c7e1b99",
+    "excerpt_sha256": "3b43b12f2a64cf94696d1444cf4dbd8b1375f5eb4535c1d3b58e90462f81fabc"
+  },
+  {
+    "station": "CTAV",
+    "stream": "CA.CTAV..HNZ",
+    "source_id": "tail-CA-CTAV.mseed",
+    "url": "https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CTAV&cha=HNZ&start=2025-04-28T10:27:00&end=2025-04-29T00:00:00",
+    "ranges": [
+      [
+        185856,
+        197120
+      ]
+    ],
+    "sample_sha256_i32le": "62dc60f48d5f59d6db0f84a6d6ef8a6f8da679a516b89b791923e245aacf023f",
+    "excerpt_sha256": "978e8e562cda0a2945ef7f60215e27b21b18d7746f1a771c98be3e9712383f1f"
+  }
+]

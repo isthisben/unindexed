@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mseed binary
+*.png binary
+*.ttf binary
+launch/fonts/*.txt -text
+examples/blackout/snapshot/* -text
+examples/blackout/snapshot/manifest.jsonl text eol=lf

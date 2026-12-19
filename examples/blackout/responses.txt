@@ -1,0 +1,93 @@
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:34:30
+HTTP/1.1 204 No Content
+Date: Sat, 19 Dec 2026 21:04:58 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:58
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:04:59 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:59
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:05:00 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:37:00
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:05:00 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:58.910000
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:26:20 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+Body-SHA256 (computed) dad3b684a4009657a19edd3f0d3e43431f8c5cda37e4d0de938b4ec7688596b4
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:58.909999
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:26:21 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+Body-SHA256 (computed) 79153b42deaa8a85744c0524b5701ab1a67a0a61d8a15876fcac8ca37bf7b7a5
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:58.909999
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:26:23 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+Body-SHA256 (computed) 79153b42deaa8a85744c0524b5701ab1a67a0a61d8a15876fcac8ca37bf7b7a5
+
+GET https://ws.icgc.cat/fdsnws/dataselect/1/query?net=CA&sta=CESP&cha=HNZ&start=2025-04-28T10:33:30&end=2025-04-28T10:35:58.910000
+HTTP/1.1 200 OK
+Date: Sat, 19 Dec 2026 21:26:24 GMT
+Server: SeisComP-FDSNWS/1.2.4
+Access-Control-Allow-Headers: Authorization
+Access-Control-Expose-Headers: WWW-Authenticate
+Access-Control-Allow-Origin: *
+Content-Type: application/vnd.fdsn.mseed
+Content-Disposition: attachment; filename=fdsnws.mseed
+Transfer-Encoding: chunked
+
+Body-SHA256 (computed) dad3b684a4009657a19edd3f0d3e43431f8c5cda37e4d0de938b4ec7688596b4
+

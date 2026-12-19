@@ -1,0 +1,6 @@
+include install_skill.py
+recursive-include skills/unindexed *.md *.py *.yaml
+recursive-include tests *.py
+recursive-include examples/blackout *.py *.md *.txt *.csv *.json *.jsonl *.mseed
+include launch/README.md
+recursive-include launch *.py *.png *.ttf *.txt

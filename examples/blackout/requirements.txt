@@ -1,0 +1,5 @@
+# Optional full study. Python 3.13, plus Poppler's pdftotext and pdfimages.
+numpy==2.5.5
+obspy==1.5.2
+pillow==13.0.0
+scipy==1.18.1

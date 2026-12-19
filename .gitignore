@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.venv/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+.cache/
+*.sqlite*
+
+# Local drafts stay out of public releases.
+/launch/*.md
+!/launch/README.md

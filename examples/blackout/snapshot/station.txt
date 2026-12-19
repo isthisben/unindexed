@@ -1,0 +1,2 @@
+#Network|Station|Location|Channel|Latitude|Longitude|Elevation|Depth|Azimuth|Dip|SensorDescription|Scale|ScaleFreq|ScaleUnits|SampleRate|StartTime|EndTime
+CA|CESP||HNZ|42.115731|1.812576|1143.0|0.0|0.0|-90.0|Nanometrics Titan Accelerometer|816000.0|1.0|M/S**2|200.0|2022-05-26T00:00:00|

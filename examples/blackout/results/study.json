@@ -1,0 +1,184 @@
+{
+  "census": {
+    "inventory": 106,
+    "active": 77,
+    "initially_empty": 33,
+    "padded_empty": 32,
+    "recovered_complete": [
+      "CA.ARES..HNZ",
+      "CA.CELO..HNZ",
+      "CA.CESP..HNZ",
+      "CA.CGRY..HNZ",
+      "CA.CLLI..HNZ",
+      "CA.CTAV..HNZ"
+    ],
+    "recovered_partial": {
+      "CA.CFLI..HNZ": 105
+    },
+    "still_empty": 26,
+    "new_samples": 72105,
+    "availability_matches_if_latest_exclusive": 7,
+    "matched": 71,
+    "matched_narrow_empty": 30,
+    "matched_empty_after_extension": 23,
+    "matched_padded_empty": {
+      "before": 0,
+      "event": 29,
+      "after": 0
+    },
+    "baselines": {
+      "before": 77,
+      "event": 77,
+      "after": 78
+    },
+    "availability_boundary_checks": {
+      "CA.AVIN..HNZ": {
+        "latest": "2025-04-28T10:33:19.745000Z",
+        "last_sample_before_break": "2025-04-28T10:33:19.740000Z"
+      },
+      "CA.BLAN..HNZ": {
+        "latest": "2025-04-28T10:33:21.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:20.995000Z"
+      },
+      "CA.CFLI..HNZ": {
+        "latest": "2025-04-28T10:33:30.525000Z",
+        "last_sample_before_break": "2025-04-28T10:33:30.520000Z"
+      },
+      "CA.CGIS..HNZ": {
+        "latest": "2025-04-28T10:33:20.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:19.995000Z"
+      },
+      "CA.CGRN..HNZ": {
+        "latest": "2025-04-28T10:33:20.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:19.995000Z"
+      },
+      "CA.LLIS..HNZ": {
+        "latest": "2025-04-28T10:33:20.665000Z",
+        "last_sample_before_break": "2025-04-28T10:33:20.660000Z"
+      },
+      "CA.MTJR..HNZ": {
+        "latest": "2025-04-28T10:33:20.765000Z",
+        "last_sample_before_break": "2025-04-28T10:33:20.760000Z"
+      },
+      "CA.OLOS..HNZ": {
+        "latest": "2025-04-28T10:33:19.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:18.995000Z"
+      },
+      "CA.SCOL..HNZ": {
+        "latest": "2025-04-28T10:33:23.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:22.995000Z"
+      },
+      "CA.VIES..HNZ": {
+        "latest": "2025-04-28T10:33:19.000000Z",
+        "last_sample_before_break": "2025-04-28T10:33:18.995000Z"
+      }
+    }
+  },
+  "espinalbet": {
+    "records_received": 38795,
+    "records_in_day": 38794,
+    "inside_day_samples": 17280000,
+    "outside_day_samples": 481,
+    "sha256_i32le": "8a9c60268d67feb623bb78f16dd9b90935ccde972c1e98616b1057c955a89e6c",
+    "backward_starts": 239,
+    "max_reversal_us": 48312635000,
+    "short_responses_offset": 8634880,
+    "adjacent_records": [
+      {
+        "stream": "CA.CESP..HNZ",
+        "start": "2025-04-28T23:59:54.640000Z",
+        "end": "2025-04-28T23:59:56.985000Z",
+        "offset": 19478016,
+        "bytes": 512,
+        "samples": 469,
+        "step_us": 5000,
+        "encoding": "Steim2",
+        "sha256": "8b7300c45ae307d8dc7dc3d01f489a52a4b7194e6ab448c934b82bc1903aa3be"
+      },
+      {
+        "stream": "CA.CESP..HNZ",
+        "start": "2025-04-28T10:34:42.005000Z",
+        "end": "2025-04-28T10:34:43.370000Z",
+        "offset": 19478528,
+        "bytes": 512,
+        "samples": 273,
+        "step_us": 5000,
+        "encoding": "Steim2",
+        "sha256": "0ed6c2d32a3b551bc6140464cc0ac9b3385cac2d2aa994eff6beb84ca7d59111"
+      }
+    ]
+  },
+  "documents": {
+    "card_latitude": 41.1157,
+    "channel_latitude": 42.115731,
+    "latitude_delta_degrees": 1.000031,
+    "bulletin": "https://icgc-web-pro.s3.eu-central-1.amazonaws.com/produccio/s3fs-public/2026-06/butsis2025.pdf#page=9",
+    "ac_disconnection_utc": "2025-04-28T10:33:21.535000Z",
+    "timing_figure": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/entso-e_incident_report_ES-PT_April_2025_06.pdf#page=12"
+  },
+  "grid_comparison": {
+    "screen_channels": 42,
+    "smallest_control_mean_abs_hz": 0.685,
+    "separation_approx_km": 901,
+    "stations": {
+      "ES.EGRO..HNZ": {
+        "band_power": {
+          "2025-04-21": {
+            "source": "before-ES-EALB.mseed",
+            "pre_counts_squared": 6.539954,
+            "post_counts_squared": 6.554538,
+            "change_db": 0.01
+          },
+          "2025-04-28": {
+            "source": "event-ES-EALB.mseed",
+            "pre_counts_squared": 11.881876,
+            "post_counts_squared": 0.008455,
+            "change_db": -31.48
+          },
+          "2025-05-05": {
+            "source": "after-ES-EALB.mseed",
+            "pre_counts_squared": 0.259883,
+            "post_counts_squared": 0.277956,
+            "change_db": 0.29
+          }
+        },
+        "chart_points": 27,
+        "median_abs_difference_hz": 0.06,
+        "max_abs_difference_hz": 0.36,
+        "sensitivity_median_range_hz": [
+          0.06,
+          0.08
+        ]
+      },
+      "ES.EXVI3..HNZ": {
+        "band_power": {
+          "2025-04-21": {
+            "source": "before-ES-EXTA2.mseed",
+            "pre_counts_squared": 4465.274095,
+            "post_counts_squared": 2812.856048,
+            "change_db": -2.01
+          },
+          "2025-04-28": {
+            "source": "event-ES-EXTA2.mseed",
+            "pre_counts_squared": 12603.85527,
+            "post_counts_squared": 0.8639,
+            "change_db": -41.64
+          },
+          "2025-05-05": {
+            "source": "after-ES-EXTA2.mseed",
+            "pre_counts_squared": 14061.962769,
+            "post_counts_squared": 13781.791202,
+            "change_db": -0.09
+          }
+        },
+        "chart_points": 27,
+        "median_abs_difference_hz": 0.05,
+        "max_abs_difference_hz": 0.27,
+        "sensitivity_median_range_hz": [
+          0.04,
+          0.06
+        ]
+      }
+    }
+  }
+}

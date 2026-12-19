@@ -1,0 +1,31 @@
+name: Verify unindexed
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Replay saved evidence and run tests
+        run: |
+          python -I -S examples/blackout/replay.py
+          python -m unittest -v
+      - name: Check standalone skill
+        run: |
+          python install_skill.py --skills-dir "$RUNNER_TEMP/skills"
+          python -I -S "$RUNNER_TEMP/skills/unindexed/scripts" verify examples/blackout/snapshot/manifest.jsonl
+      - name: Check packaged CLI
+        run: |
+          python -m pip install --no-deps .
+          unindexed verify examples/blackout/snapshot/manifest.jsonl

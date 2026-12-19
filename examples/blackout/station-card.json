@@ -1,0 +1,13 @@
+{
+  "url": "https://www.icgc.cat/ca/Ambits-tematics/Riscos-i-emergencies/Terratremols/Xarxes-sismiques/Estacio-sismica-dEspinalbet-CESP",
+  "status": 200,
+  "at": "2026-12-19T21:04:52.823585+00:00",
+  "bytes": 167384,
+  "sha256": "3d8ddd564ce62e01c3e5fdf692d525d330e771f5d109821fad0614c041363a16",
+  "byte_range": [
+    153808,
+    154017
+  ],
+  "excerpt_utf8": "<strong>Codi:</strong>&nbsp;CA.CESP <strong>Nom:</strong>&nbsp;Espinalbet</p><p><strong>Latitud:</strong>&nbsp;41.1157 N&nbsp;<strong>Longitud:</strong>&nbsp;1.8126 E&nbsp;<strong>Alçada:</strong>&nbsp;1143 m",
+  "excerpt_sha256": "4cda6dff40a64f12fa660eb1b8037278bd7395e59e816dcf10cc2eca9980746c"
+}

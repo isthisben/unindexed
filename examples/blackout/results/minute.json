@@ -1,0 +1,87 @@
+{
+  "stream": "CA.CESP..HNZ",
+  "start": "2025-04-28T10:33:30.000000Z",
+  "end_exclusive": "2025-04-28T10:34:30.000000Z",
+  "rate_hz": 200,
+  "responses": {
+    "minute": {
+      "end_utc": "10:34:30",
+      "http": 204,
+      "bytes": 0,
+      "records": 0,
+      "in_minute": 0
+    },
+    "end58": {
+      "end_utc": "10:35:58",
+      "http": 200,
+      "bytes": 4608,
+      "records": 9,
+      "in_minute": 0
+    },
+    "micro-909999": {
+      "end_utc": "10:35:58.909999",
+      "http": 200,
+      "bytes": 4608,
+      "records": 9,
+      "in_minute": 0
+    },
+    "micro-910000": {
+      "end_utc": "10:35:58.910000",
+      "http": 200,
+      "bytes": 22016,
+      "records": 43,
+      "in_minute": 12000
+    },
+    "end59": {
+      "end_utc": "10:35:59",
+      "http": 200,
+      "bytes": 22016,
+      "records": 43,
+      "in_minute": 12000
+    },
+    "wider": {
+      "end_utc": "10:37:00",
+      "http": 200,
+      "bytes": 43008,
+      "records": 84,
+      "in_minute": 12000
+    }
+  },
+  "end_change_us": 1,
+  "contributing_records": 28,
+  "contributing_bytes_half_open": [
+    5120,
+    19456
+  ],
+  "contributing_sha256": "9713a228b4411e88ff637e927685a398daed829d6c866ed7c301857a48991ced",
+  "first_added_records": [
+    {
+      "stream": "CA.CESP..HNZ",
+      "start": "2025-04-28T10:35:58.910000Z",
+      "end": "2025-04-28T10:36:00.945000Z",
+      "offset": 4608,
+      "bytes": 512,
+      "samples": 407,
+      "step_us": 5000,
+      "encoding": "Steim2",
+      "sha256": "5ba24d93cac8dbf996fbe056eed0f5d363cd9b79d62fe2b74abf8bda27f6ce26"
+    },
+    {
+      "stream": "CA.CESP..HNZ",
+      "start": "2025-04-28T10:33:28.580000Z",
+      "end": "2025-04-28T10:33:30.775000Z",
+      "offset": 5120,
+      "bytes": 512,
+      "samples": 439,
+      "step_us": 5000,
+      "encoding": "Steim2",
+      "sha256": "9d33cdd803f11b596864b5ad1bad5232b1ce5d1e92fc67e3d497fb62e626020f"
+    }
+  ],
+  "backward_step_us": 150330000,
+  "sample_range_counts": [
+    205318,
+    205649
+  ],
+  "sample_sha256_i32le": "5b3c775856e05acb15d9071f25f8a1b3ac510710972cfce39e39cdf8a006e104"
+}
